@@ -1,5 +1,5 @@
-import logo from './logo.svg';
-import './App.css';
+import logo from "./logo.svg";
+import "./App.css";
 
 function App() {
   return (
@@ -18,6 +18,34 @@ function App() {
           Learn React
         </a>
       </header>
+    </div>
+  );
+}
+
+import me from "./Me";
+
+function App() {
+  return (
+    <div>
+      <h1>
+        {me.ime} {me.prezime}
+      </h1>
+    </div>
+  );
+}
+
+import { x, y, z } from "./Values";
+import me from "./Me";
+
+function App() {
+  return (
+    <div>
+      <h1>
+        {me.ime} {me.prezime}
+      </h1>
+      <p>Vrijednost x: {x}</p>
+      <p>Vrijednost y: {y}</p>
+      <p>Vrijednost z: {z.toString()}</p>
     </div>
   );
 }
